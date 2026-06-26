@@ -1,0 +1,24 @@
+# 《企业级 RAG 知识检索系统》实战代码依赖
+# Python 版本要求：>= 3.10
+# 安装：pip install -r requirements.txt
+
+# 向量数据库客户端
+pymilvus==2.4.9
+
+# 稀疏检索（BM25）
+rank-bm25==0.2.2
+
+# 文本切分与基础 NLP
+numpy==1.26.4
+
+# 大模型与 Embedding（OpenAI 兼容协议，可对接 Qwen/GLM/Kimi）
+openai==1.40.0
+
+# 重排（Cross-Encoder）
+sentence-transformers==3.0.1
+
+# 环境变量加载
+python-dotenv==1.0.1
+
+# HTTP 请求（网络增强检索，可选）
+requests==2.32.3
